@@ -1,0 +1,14 @@
+# Generic PHP .gitignore
+
+# Composer
+/vendor/
+/composer.lock
+
+# Logs and caches
+*.log
+*.cache
+*.tmp
+
+# Environment files
+.env
+.env.*
